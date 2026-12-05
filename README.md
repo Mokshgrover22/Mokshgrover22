@@ -1,8 +1,8 @@
 - 👋 Hi, I’m @Moksh Grover
-- 👀 I’m interested in Cloud and Cyber Security
-- 🌱 I’m currently learning Azure
+- 👀 I’m interested in A.I security, GRC, FORENSICS, VAPT
+- 🌱 I’m currently learning AI SEC
 - 💞️ I’m looking to collaborate soon
-- 📫 How to reach me ...
+- 📫 How to reach me ... (dont)
 
 <!---
 Mokshgrover22/Mokshgrover22 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
